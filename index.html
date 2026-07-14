@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cicada Promise is a cinematic interactive story about the final summer before graduation.">
+  <title>Cicada Promise</title>
+  <style>
+    :root { color-scheme: dark; --ink:#f8f5ed; --muted:#c5c8cf; --night:#081426; --blue:#123257; --sun:#ffbd54; --coral:#f46f42; }
+    * { box-sizing: border-box; }
+    body { margin:0; min-width:320px; background:radial-gradient(circle at 20% 0%,#285a80 0,#102842 34%,var(--night) 78%); color:var(--ink); font-family:Avenir Next, Avenir, Helvetica Neue, Arial, sans-serif; line-height:1.6; }
+    main { width:min(920px, calc(100% - 40px)); margin:0 auto; padding:72px 0 56px; }
+    .eyebrow { color:var(--sun); font-size:.78rem; font-weight:700; letter-spacing:.18em; text-transform:uppercase; }
+    h1 { margin:.35rem 0 .2rem; font-size:clamp(3rem,10vw,6.4rem); line-height:.95; letter-spacing:-.06em; }
+    .tagline { margin:0; color:#fff2d6; font-size:clamp(1.15rem,3vw,1.7rem); }
+    .rule { height:1px; margin:50px 0; background:linear-gradient(90deg,var(--coral),transparent); }
+    section { margin:38px 0; }
+    h2 { margin:0 0 12px; color:var(--sun); font-size:1.05rem; letter-spacing:.14em; text-transform:uppercase; }
+    p { max-width:720px; margin:0 0 16px; color:var(--muted); font-size:1.06rem; }
+    strong { color:var(--ink); }
+    .features { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; margin-top:22px; }
+    .feature { padding:20px; border:1px solid rgba(255,255,255,.14); border-radius:16px; background:rgba(4,13,25,.35); color:#e4e9ec; }
+    .feature b { display:block; margin-bottom:5px; color:var(--sun); }
+    .facts { display:flex; flex-wrap:wrap; gap:10px; margin-top:20px; }
+    .facts span { padding:7px 12px; border-radius:999px; background:rgba(255,255,255,.09); color:#f3ede0; font-size:.9rem; }
+    footer { margin-top:64px; padding-top:22px; border-top:1px solid rgba(255,255,255,.14); color:#9ba6b2; font-size:.9rem; }
+    footer a { color:var(--sun); text-decoration:none; }
+    @media (max-width:620px) { main { width:min(100% - 30px,920px); padding-top:52px; } .features { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="eyebrow">Interactive story</div>
+      <h1>Cicada<br>Promise</h1>
+      <p class="tagline">One summer. Ten memories. The choice that stays with you.</p>
+    </header>
+
+    <div class="rule"></div>
+
+    <section>
+      <h2>The Story</h2>
+      <p>The final bell has rung, and Leo has one summer before life changes. With Sunny, Luna, and Charlie, he makes a list of ten promises to finish before graduation: see the rooftop sunrise, record a song, sneak back into school, watch fireworks, and more.</p>
+      <p>Each memory brings a choice. Some are playful. Some are difficult. All of them move the story toward the future Leo decides to claim.</p>
+    </section>
+
+    <section>
+      <h2>Your Summer</h2>
+      <div class="features">
+        <div class="feature"><b>Choose the moment</b>Shape conversations, friendships, and the direction of Leo's final summer.</div>
+        <div class="feature"><b>Find an ending</b>Discover three heartfelt endings: love with Sunny, love with Luna, or an unforgettable friendship.</div>
+        <div class="feature"><b>Return anytime</b>Use the Story Map to revisit memories, replay scenes, and improve your chapter stars.</div>
+        <div class="feature"><b>Stay in the mood</b>Play with calm seaside music or turn it off whenever you want.</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Made for the Journey</h2>
+      <p><strong>Cicada Promise</strong> is a landscape interactive visual novel for iPhone and iPad. It is built with SpriteKit and Objective-C, supports iOS 13 and later, and saves your story progress on your device.</p>
+      <div class="facts"><span>iOS 13+</span><span>iPhone &amp; iPad</span><span>Landscape play</span><span>English</span></div>
+    </section>
+
+    <footer>© 2026 ZJIA Game. All rights reserved. · <a href="privacy.html">Privacy Policy</a></footer>
+  </main>
+</body>
+</html>
